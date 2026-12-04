@@ -47,4 +47,4 @@ python -m pytest tests/ -v
 
 ## Licence
 
-Released into the public domain under the [Unlicense](https://unlicense.org/). See [LICENSE](LICENSE) if present.
+This repository has no LICENSE file, so its licence is not stated. Ask the author before reusing the code.
